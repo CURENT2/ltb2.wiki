@@ -2,4 +2,4 @@
 
 LTB, one-stop solution for power system simulation
 
-## [Documentation](./wiki/Documentation.md)
+## [Documentation](https://github.com/CURENT/ltb2/wiki/Documentation)
