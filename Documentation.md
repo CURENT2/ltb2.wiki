@@ -1,21 +1,19 @@
-# Documentation
+# Getting started
 
-## Getting started
+## Installation of ANDES
 
-### Installation of ANDES
+## Installation of AMS
 
-### Installation of AMS
+## Installation of DiME and LTBVis
 
-### Installation of DiME and LTBVis
+# Examples
 
-## Examples
+## Use ANDES for power system dynamic simulation
 
-### Use ANDES for power system dynamic simulation
+## Use AMS for power market simulation
 
-### Use AMS for power market simulation
+## Use ANDES and AMS for **dispatch-dynamic co-simulation**
 
-### Use ANDES and AMS for **dispatch-dynamic co-simulation**
+## Use LTB for real-time power grid simulation and visualization
 
-### Use LTB for real-time power grid simulation and visualization
-
-## About LTB
+# About LTB
