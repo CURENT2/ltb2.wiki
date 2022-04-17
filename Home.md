@@ -18,6 +18,6 @@ LTB, one-stop solution for power system simulation
 
 ### Use ANDES and AMS for **dispatch-dynamic co-simulation**
 
-### Use LTB for real-time virtual power grid simulation and visualization
+### Use LTB for real-time power grid simulation and visualization
 
 ## About LTB
